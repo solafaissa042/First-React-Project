@@ -1,0 +1,99 @@
+.ContactComContainer{
+    margin: 160px 40px 60px 40px;
+    padding: 10px;
+    position: relative;
+}
+
+
+
+
+
+.ContactComContainer .h{
+    padding: 20px;
+    width: 60%;
+    margin: auto;
+    text-align: center;
+    color: #fff;
+}
+
+.ContactComContainer .Email{
+    padding: 20px;
+    width: 60%;
+    margin: auto;
+    text-align: center;
+    display: flex;
+    gap: 20px;
+    justify-content: center;
+}
+
+.ContactComContainer .Email input{
+    background-color: transparent;
+    border: none;
+    border-bottom: 1px solid #fff;
+    color: #fff;
+    outline: none;
+}
+
+.ContactComContainer .Email button{
+    background-color: transparent;
+    padding: 6px 15px;
+    border-radius: 30px;
+    border-color: #fff;
+    color: #fff;
+}
+
+
+.ContactComBoxs{
+    margin: 40px 0;
+    padding: 40px 0;
+    color: #fff;
+    display: flex;
+    justify-content: space-around;
+}
+
+@media (min-width:1269px){
+    .ContactComContainer::before{
+        content: '';
+        background-image: url(footerbg.png);
+        position: absolute;
+        width: 1200px;
+        height: 700px;
+        background-size: cover;
+        background-repeat: no-repeat;
+        z-index: -1;
+        bottom: 10px;
+    }
+}
+
+@media (max-width:1270px){
+    .ContactComContainer .h{
+        color: #000;
+    }
+    
+    
+    .ContactComContainer .Email input{
+        border-bottom: 1px solid #000;
+        color: #000;
+    }
+    
+    .ContactComContainer .Email button{
+        border-color: #000;
+        color: #000;
+    }
+    
+    
+    .ContactComBoxs{
+        color: #000;
+    }
+    
+}
+
+
+@media (max-width:768px){
+    .ContactComBoxs{
+        flex-wrap: wrap;
+    }
+    .ContactComContainer .h{
+        width: 90%;
+    }
+}

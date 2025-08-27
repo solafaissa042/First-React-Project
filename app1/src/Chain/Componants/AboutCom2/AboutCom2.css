@@ -1,0 +1,87 @@
+.AboutCom2Container{
+    margin: 60px 40px;
+    padding: 10px;
+    position: relative;
+}
+
+
+
+.AboutCom2Text{
+    text-align: center;
+    margin: 20px 0;
+    padding: 20px 0;
+}
+
+
+
+.AboutCom2Text h2{
+    width: 40%;
+    margin: auto;
+    margin-bottom: 20px;
+}
+
+.AboutCom2Text p{
+    width: 50%;
+    margin: auto;
+    color: #afafaf;
+}
+
+.AboutCom2Box{
+    padding: 20px;
+    margin: 20px;
+    display: grid;
+    grid-template-columns: 2fr 1fr;
+    /* justify-content: space-between; */
+    gap: 50px;
+}
+
+.AboutCom2Box1{
+    padding: 30px 0;
+}
+
+.AboutCom2Box2{
+    padding: 30px 20px;
+    /* height: 100%; */
+    /* width: 30%; */
+}
+
+@media (max-width:992px){
+    .AboutCom2Container{
+        margin: 60px 0;
+    }
+    .AboutCom2Text h2, .AboutCom2Text p{
+        width: 90%;
+    }
+    .AboutCom2Box{
+        padding: 20px;
+        margin: 20px;
+        display: flex;
+        flex-direction: column;
+        justify-content: space-between;
+        align-items: center;
+        gap: 50px;
+        width: 100%;
+    }
+    .AboutCom2Box1{
+        padding: 30px 20px;
+        display: flex;
+        flex-wrap: wrap;
+        gap: 20px;
+        justify-content: space-around;
+        align-items: center;
+    }
+    
+}
+
+@media (min-width:992px){
+    .AboutCom2Container::before{
+        content: '';
+        background-image: url(aboutbg.jpg);
+        position: absolute;
+        width: 100%;
+        height: 100%;
+        z-index: -1;
+        background-size: contain;
+        background-repeat: no-repeat; 
+    }
+}

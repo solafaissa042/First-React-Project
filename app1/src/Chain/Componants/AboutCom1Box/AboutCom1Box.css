@@ -1,0 +1,23 @@
+.AboutCom1BoxContainer h4{
+    font-weight: bold;
+    transition: 0.5s;
+}
+
+.AboutCom1BoxContainer h4:hover{
+    color: #84b9ff;
+    cursor: pointer;
+}
+
+
+@media (max-width:768px){
+    .AboutCom1BoxContainer{
+        padding: 20px 20px 0px 20px;
+        border-radius: 0 20px;
+        box-shadow: 0 0 20px #84b9ff;
+        height: 150px;
+        width: 200px;
+    }
+    .AboutCom1BoxContainer h4{
+        text-align: center;
+    }
+}

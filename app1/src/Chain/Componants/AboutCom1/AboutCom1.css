@@ -1,0 +1,79 @@
+.AboutCom1Container{
+    margin: 60px 40px;
+    padding: 10px;
+    display: flex;
+    justify-content: space-between;
+    gap: 10px;
+}
+
+
+.AboutCom1GeneralBox{
+    padding: 20px;
+}
+
+
+
+
+
+.AboutCom1GeneralBox h2{
+    font-weight: bolder;
+    width: 80%;
+    line-height: 40px;
+    letter-spacing: 1px;
+    margin-bottom: 20px;
+}
+
+
+.AboutCom1GeneralBox p{
+    line-height: 30px;
+    letter-spacing: 1px;
+    margin-bottom: 40px;
+    color: #afafaf;
+}
+
+.AboutCom1Box{
+    padding: 20px;
+    display: flex;
+    justify-content: space-around;
+    flex-wrap: wrap;
+    gap: 20px;
+    align-items: center;
+}
+
+
+.AboutCom1Image{
+    text-align: center;
+}
+
+.AboutCom1Image img{
+    width: 500px;
+}
+
+@media (max-width:992px){
+    .AboutCom1Container{
+        margin: 60px 20px;
+        padding: 10px;
+        display: flex;
+        flex-direction: column;
+        justify-content: space-around;
+        align-items: center;
+    }
+    .AboutCom1Image{
+       display: none;
+    }
+    .AboutCom1GeneralBox{
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+    }
+   
+   
+    .AboutCom1GeneralBox h2, .AboutCom1GeneralBox p, .AboutCom1GeneralBox button{
+        width: 90%;
+        margin: 20px auto;
+        text-align: center;
+        
+    }
+    
+}
+

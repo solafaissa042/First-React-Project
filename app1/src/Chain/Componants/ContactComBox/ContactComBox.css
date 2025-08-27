@@ -1,0 +1,14 @@
+.ContactComBox h2{
+    margin-bottom: 30px;
+}
+
+@media (max-width:768px){
+    .ContactComBox {
+        padding: 30px;
+        margin-bottom: 30px;
+        width: 200px;
+        box-shadow: 0 0 20px #84b9ff;
+        border-radius: 0 20px;
+        height: 250px;
+    }
+}

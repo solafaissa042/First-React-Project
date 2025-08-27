@@ -1,0 +1,103 @@
+.ServicesContainer{
+    margin: 40px;
+    padding: 40px;
+   /*  display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center; */
+}
+
+.ServicesText{
+    padding: 20px 0;
+    margin-bottom: 70px;
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+    align-items: center;
+    text-align: center;
+}
+
+.ServicesText h2{
+    width: 30%;
+    margin: auto;
+}
+
+.ServicesText p{
+    width: 60%;
+    margin: auto;
+    color: #afafaf;
+}
+
+
+.ServicesText p .link{
+    text-decoration: none;
+}
+
+.ServicesBox{
+    padding: 20px;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    gap: 30px;
+}
+
+
+
+@media (min-width:601px) and (max-width:1200px){
+    .ServicesBox{
+        flex-wrap: wrap;
+        gap: 25px;
+    }
+    .ServicesText h2{
+        width: 50%;
+    }
+}
+
+
+
+
+
+.ServicesContainer::before{
+    content: '';
+    background-image: url(servicesrightdec.png);
+    position: absolute;
+    width: 90%;
+    height: 70%;
+    background-repeat: no-repeat;
+    background-size: contain;
+    z-index: -1;
+}
+
+.ServicesContainer::after{
+    content: '';
+    background-image: url(servicesleftdec.png);
+    position: absolute;
+    width: 150px;
+    height: 250px;
+    bottom: -50px;
+    left: 0;
+    background-repeat: no-repeat;
+    background-size: contain;
+    z-index: -1;
+}
+
+@media (max-width:600px){
+    .ServicesBox{
+        flex-direction: column;
+    }
+    .ServicesText h2{
+        width: 70%;
+    }
+    .ServicesText p{
+        width: 80%;
+    }
+    .ServicesContainer::before{
+        width: 70%;
+    }
+}
+
+@media (min-width:600px) and (max-width:992px){
+    .ServicesContainer::before{
+        width: 80%;
+    }
+}
